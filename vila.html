@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="sv">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1e2b">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none'">
+<title>Reseräkning · Vila</title>
+<style>
+body{margin:0;background:#0e1e2b;color:#b8d5e8;font:16px system-ui}
+a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;color:inherit;text-decoration:none;gap:14px}
+svg{width:44px}
+</style>
+<a href="./" aria-label="Starta Reseräkning">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 2v10M6 5a9 9 0 1 0 12 0"/></svg>
+Tryck för att starta
+</a>
+<script>
+function start(){location.replace('./')}
+document.querySelector('a').onclick=e=>{e.preventDefault();start()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)start()})
+window.addEventListener('pageshow',e=>{if(e.persisted&&!document.hidden)start()})
+</script>
+</html>
